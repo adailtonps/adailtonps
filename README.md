@@ -1,6 +1,6 @@
 ## Oiii! Eu sou o Adailton Silveira 👋
 
-Desenvolvedor backend em formação (Java e Spring Boot) e estudante de Engenharia de Software na UNINTER.
+Desenvolvedor backend em formação (Java e Spring Boot) e estudante de Engenharia de Software.
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=adailtonps&show_icons=true&theme=dark&title_color=e06c9f&ring_color=e06c9f" alt="Estatísticas do GitHub" />
